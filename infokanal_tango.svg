@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #209e41;
+      }
+
+      .cls-3 {
+        fill: #e20613;
+      }
+
+      .cls-4 {
+        fill: #35a8e0;
+      }
+    </style>
+  </defs>
+  <polygon class="cls-2" points="62.94 89.93 50.03 110.14 105.71 110.14 118.61 89.93 62.94 89.93"/>
+  <polygon class="cls-3" points="79.61 63.81 66.72 84 122.4 84 135.29 63.81 79.61 63.81"/>
+  <path class="cls-4" d="m101.96,116l-9.69,15.18-.41.64c-1.82,2.64-4.88,4.37-8.33,4.37h-50.14l12.89-20.19h55.68Z"/>
+  <path class="cls-1" d="m149.93,89.93l-26.41,41.25-.41.64c-1.82,2.64-4.88,4.37-8.33,4.37h-18.82l29.61-46.25h24.35Z"/>
+  <polygon class="cls-1" points="153.71 84 165.8 65.07 166.61 63.81 142.26 63.81 129.37 84 153.71 84"/>
+</svg>
