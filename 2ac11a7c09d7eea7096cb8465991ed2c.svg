@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="logo" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: url(#radial-gradient);
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="2650.462" cy="7041.523" fx="2650.462" fy="7051.794" r="93.677" gradientTransform="translate(2433.218 7192.629) rotate(-38.977) scale(1 -.991)" gradientUnits="userSpaceOnUse">
+      <stop offset=".129" stop-color="#5660cf"/>
+      <stop offset="1" stop-color="#101326"/>
+    </radialGradient>
+    <linearGradient id="linear-gradient" x1="97.78" y1="7234.476" x2="97.78" y2="7262.269" gradientTransform="translate(0 7354.551) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5da57"/>
+      <stop offset="1" stop-color="#e8c841"/>
+    </linearGradient>
+  </defs>
+  <path class="cls-2" d="M46.436,153.637s-17.311-14.485-8.479-45.337c8.832-30.852,18.371-57.348,18.371-57.348,0,0,8.362,3.063,15.191,7.302s13.661,10.129,13.661,10.129c0,0,1.413-6.596,4.356-12.012s7.535-10.008,7.535-10.008c0,0,24.846,11.895,44.16,33.208,19.314,21.313,31.325,48.4,31.325,48.4l-27.203,22.727s-8.242-27.673-19.547-50.696c-11.305-23.023-28.146-41.627-28.146-41.627,0,0-1.766,7.889-.59,15.544,1.176,7.656,4.123,14.601,4.123,14.601l-16.488,6.359s-3.533-14.131-7.889-20.254-14.485-12.481-14.485-12.481c0,0-4.162,19.939-.237,39.412,3.925,19.473,11.305,33.131,11.305,33.131l-26.966,18.95Z"/>
+  <polygon class="cls-1" points="92.126 120.075 86.004 99.998 102.491 92.283 109.557 108.887 92.126 120.075"/>
+</svg>
